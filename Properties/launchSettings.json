@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "simtoolkit": {
+      "commandName": "MsixPackage"
+    }
+  }
+}
